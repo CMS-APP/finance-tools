@@ -13,6 +13,10 @@ import matplotlib.pyplot as plt
 if __name__ == "__main__":
     logging = False
     testing = False
+
+    key = os.environ.get("MJ_APIKEY_PUBLIC")
+    print(key)
+
     if len(sys.argv) > 1:
         if "-l" in sys.argv:
             logging = True

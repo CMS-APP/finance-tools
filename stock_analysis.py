@@ -45,8 +45,7 @@ def find_good_stocks(start_date, end_date, interval, tickers, max_stocks, loggin
     compare_stock_off_all_time_high = (dow.off_all_time_high + nasdaq.off_all_time_high + fang.off_all_time_high + sp500.off_all_time_high) / 4
 
     normal_stocks = [dow, nasdaq, fang, sp500]
-
-    start_time = time.time()  # Start time for progress tracking
+    start_time = time.time()
 
     print("Filtering tickers...")
 
@@ -76,9 +75,22 @@ def find_good_stocks(start_date, end_date, interval, tickers, max_stocks, loggin
                     "| Total Tickers: " + str(len(tickers)),
                 )
 
-                print(
-                    f"{prog_text} | [{'*' * done_text}{' ' * not_done_text}] | Time Remaining: {remaining_time:.2f} seconds"
-                )
+                if (remaining_time) > 60:
+                    minutes = remaining_time / 60
+                    seconds = remaining_time % 60
+
+                    print(
+                        f"{prog_text} | [{'*' * done_text}{' ' * not_done_text}] | Time Remaining: {remaining_time:.2f} seconds"
+                    )
+
+                if (remaining_time * 60) > 60:
+                    hours = minutes / 60
+                    minutes = minutes % 60
+                    seconds = remaining_time % 60
+
+                    print(
+                        f"{prog_text} | [{'*' * done_text}{' ' * not_done_text}] | Time Remaining: {hours:.0f} hours {minutes:.0f} minutes"
+                    )
 
             company_stock = StockData(
                 ticker=ticker,

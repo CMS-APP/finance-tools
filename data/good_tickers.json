@@ -1,0 +1,388 @@
+{
+    "tickers": [
+        {
+            "ticker": "GOOG",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 63.46085303552336,
+                "yearly_return": [
+                    63.46085303552336,
+                    36.41815235008104,
+                    27.76972458065854
+                ],
+                "five_year_return": 236.73737861998498
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "GOOGL",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 64.68929942418427,
+                "yearly_return": [
+                    64.68929942418427,
+                    36.46558074813784,
+                    26.877141966974747
+                ],
+                "five_year_return": 238.81384920272558
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "NVDA",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 47.33845715912324,
+                "yearly_return": [
+                    47.33845715912324,
+                    247.03836883075834,
+                    192.93687827816964
+                ],
+                "five_year_return": 1544.3883183619655
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "MU",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 113.01814080270702,
+                "yearly_return": [
+                    113.01814080270702,
+                    62.27338313845476,
+                    21.32161361954108
+                ],
+                "five_year_return": 407.91125056028693
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "AMD",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 65.28889444722361,
+                "yearly_return": [
+                    65.28889444722361,
+                    65.84050606657676,
+                    55.50717626189326
+                ],
+                "five_year_return": 215.42959427207634
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "KLAC",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 83.18084080966857,
+                "yearly_return": [
+                    83.18084080966857,
+                    47.66583529133539,
+                    42.04447900466563
+                ],
+                "five_year_return": 506.49978884693326
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "STX",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 162.15949467035136,
+                "yearly_return": [
+                    162.15949467035136,
+                    48.563049853372405,
+                    32.555879494654995
+                ],
+                "five_year_return": 491.08408581765974
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "WWD",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 62.16642406598738,
+                "yearly_return": [
+                    62.16642406598738,
+                    38.23725698648144,
+                    28.5271551724138
+                ],
+                "five_year_return": 208.9913938912126
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "FLEX",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 87.51773049645388,
+                "yearly_return": [
+                    87.51773049645388,
+                    37.0528771384137,
+                    30.42596348884381
+                ],
+                "five_year_return": 526.5402843601895
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "INSM",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -0.5717348579596271,
+                "ytd_return": 132.0038910505837,
+                "yearly_return": [
+                    132.0038910505837,
+                    201.3400335008375,
+                    36.37921187892632
+                ],
+                "five_year_return": 505.32994923857865
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "IDCC",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -1.0237055037096376,
+                "ytd_return": 163.12280942890527,
+                "yearly_return": [
+                    163.12280942890527,
+                    92.21928665785994,
+                    51.007380809894265
+                ],
+                "five_year_return": 519.1535435716746
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "OSIS",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -2.840333515156246,
+                "ytd_return": 89.76485807777186,
+                "yearly_return": [
+                    89.76485807777186,
+                    23.51724786164113,
+                    29.99755620723361
+                ],
+                "five_year_return": 220.40344340228705
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "MDGL",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -8.080059303187548,
+                "ytd_return": 94.2857142857143,
+                "yearly_return": [
+                    94.2857142857143,
+                    80.23255813953487,
+                    63.89872039205011
+                ],
+                "five_year_return": 298.3747519606917
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "AVAV",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -7.120025376375572,
+                "ytd_return": 72.3958333333333,
+                "yearly_return": [
+                    72.3958333333333,
+                    93.80321249890284,
+                    26.3922786776126
+                ],
+                "five_year_return": 400.3286014721346
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "COOP",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -4.576731552738799,
+                "ytd_return": 131.76470588235293,
+                "yearly_return": [
+                    131.76470588235293,
+                    68.5195478969798,
+                    33.25925925925925
+                ],
+                "five_year_return": 1190.8144519289651
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "PRIM",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 126.96664568911262,
+                "yearly_return": [
+                    126.96664568911262,
+                    117.96982167352539,
+                    44.213649851632056
+                ],
+                "five_year_return": 686.5908982954439
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "TBBK",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -3.3607169529499714,
+                "ytd_return": 54.67676063352924,
+                "yearly_return": [
+                    54.67676063352924,
+                    44.32144910868314,
+                    22.594289742685937
+                ],
+                "five_year_return": 729.4871794871796
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "ATRO",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -1.891625615763548,
+                "ytd_return": 170.89227421109902,
+                "yearly_return": [
+                    170.89227421109902,
+                    24.189189189189175,
+                    61.925601750547045
+                ],
+                "five_year_return": 435.3763440860215
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "FUTU",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 103.98431048720069,
+                "yearly_return": [
+                    103.98431048720069,
+                    68.89818688981867,
+                    69.45347119645493
+                ],
+                "five_year_return": 523.4069400630915
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "IESC",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -4.345736646986131,
+                "ytd_return": 97.80890634612656,
+                "yearly_return": [
+                    97.80890634612656,
+                    245.61661759895324,
+                    78.5109489051095
+                ],
+                "five_year_return": 1328.5372522214627
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "STRL",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 164.3498492594049,
+                "yearly_return": [
+                    164.3498492594049,
+                    115.26523702031608,
+                    160.11009174311926
+                ],
+                "five_year_return": 2718.6233403214537
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "CAMT",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -6.5651413582046185,
+                "ytd_return": 61.988377968671045,
+                "yearly_return": [
+                    61.988377968671045,
+                    58.193445243804945,
+                    110.6060606060606
+                ],
+                "five_year_return": 726.7569310122502
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "POWL",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 57.40440949737897,
+                "yearly_return": [
+                    57.40440949737897,
+                    250.02698327037237,
+                    200.93382054405197
+                ],
+                "five_year_return": 1442.2054648501303
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "IRMD",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -1.8548690312069183,
+                "ytd_return": 50.50932154526235,
+                "yearly_return": [
+                    50.50932154526235,
+                    26.225133430373603,
+                    38.04420629604823
+                ],
+                "five_year_return": 262.04345815996305
+            },
+            "date": "2025-10-29",
+            "end_date": "2025-11-28"
+        }
+    ]
+}
