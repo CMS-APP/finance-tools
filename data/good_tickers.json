@@ -383,6 +383,118 @@
             },
             "date": "2025-10-29",
             "end_date": "2025-11-28"
+        },
+        {
+            "ticker": "BELFB",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -1.9171974522292912,
+                "ytd_return": 100.24707412223668,
+                "yearly_return": [
+                    100.24707412223668,
+                    41.93429309708381,
+                    67.17062634989202
+                ],
+                "five_year_return": 1189.4569515913297
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "BELFA",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -1.809694793536809,
+                "ytd_return": 34.08845738942825,
+                "yearly_return": [
+                    34.08845738942825,
+                    96.96735561135792,
+                    76.81010928961749
+                ],
+                "five_year_return": 1167.064319044204
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "CDTX",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -5.949203616013787,
+                "ytd_return": 751.4419329696025,
+                "yearly_return": [
+                    751.4419329696025,
+                    1572.7509778357235,
+                    24.71544715447156
+                ],
+                "five_year_return": 3335.220125786163
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "FEIM",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -7.6458752515090485,
+                "ytd_return": 189.589905362776,
+                "yearly_return": [
+                    189.589905362776,
+                    69.97319034852548,
+                    44.854368932038824
+                ],
+                "five_year_return": 266.4670658682635
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "SONM",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": 0.0,
+                "ytd_return": 233.4770114942529,
+                "yearly_return": [
+                    233.4770114942529,
+                    329.62962962962956,
+                    88.37209302325584
+                ],
+                "five_year_return": 1221.753986332574
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "TATT",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -6.166219839142084,
+                "ytd_return": 121.16903633491312,
+                "yearly_return": [
+                    121.16903633491312,
+                    144.40154440154438,
+                    20.839813374805605
+                ],
+                "five_year_return": 956.6037735849056
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
+        },
+        {
+            "ticker": "IZEA",
+            "exchange": "XNAS",
+            "stats": {
+                "off_all_time_high": -9.649122807017541,
+                "ytd_return": 78.81944444444446,
+                "yearly_return": [
+                    78.81944444444446,
+                    33.33333333333333,
+                    214.456252729655
+                ],
+                "five_year_return": 355.7522123893806
+            },
+            "date": "2025-11-01",
+            "end_date": "2025-12-01"
         }
     ]
 }
